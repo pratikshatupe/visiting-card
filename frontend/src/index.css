@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f7f1e6;
+  --color-paper-2: #efe6d3;
+  --color-ink: #1f1b16;
+  --color-ink-soft: #4b3f33;
+  --color-ink-mute: #8a7a66;
+  --color-line: #d9cdb6;
+  --color-line-soft: #ece3cf;
+  --color-accent: #b45a2b;
+  --color-accent-soft: #e2b894;
+  --color-accent-tint: #f3e0cd;
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: var(--color-accent-tint);
+  color: var(--color-ink);
+}
+
+/* Subtle paper texture using two soft radial gradients */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(180, 90, 43, 0.06), transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, rgba(180, 90, 43, 0.04), transparent 60%);
+  z-index: 0;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+}
+
+.card-shadow {
+  box-shadow:
+    0 1px 0 rgba(31, 27, 22, 0.03),
+    0 8px 24px -12px rgba(31, 27, 22, 0.18);
+}
+
+.dashed-frame {
+  background-image: linear-gradient(
+      to right,
+      var(--color-line) 50%,
+      transparent 50%
+    ),
+    linear-gradient(to right, var(--color-line) 50%, transparent 50%),
+    linear-gradient(to bottom, var(--color-line) 50%, transparent 50%),
+    linear-gradient(to bottom, var(--color-line) 50%, transparent 50%);
+  background-position: top, bottom, left, right;
+  background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  background-size: 12px 1px, 12px 1px, 1px 12px, 1px 12px;
+}

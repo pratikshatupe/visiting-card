@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npm audit *)",
+      "Bash(node -e \"import\\('./controllers/cardController.js'\\).then\\(\\(\\)=>console.log\\('controller ok'\\)\\); import\\('./routes/cardRoutes.js'\\).then\\(\\(\\)=>console.log\\('routes ok'\\)\\); import\\('./services/extractCard.js'\\).then\\(\\(\\)=>console.log\\('extract ok'\\)\\); import\\('./services/mailer.js'\\).then\\(\\(\\)=>console.log\\('mailer ok'\\)\\);\")",
+      "Bash(npm run *)",
+      "Bash(cmd *)",
+      "Bash(nslookup -type=SRV _mongodb._tcp.cluster0.dvv2qoh.mongodb.net)",
+      "Bash(nslookup -type=SRV _mongodb._tcp.cluster0.dvv2qoh.mongodb.net 8.8.8.8)",
+      "Bash(node server.js)",
+      "Bash(powershell *)",
+      "PowerShell(Get-NetTCPConnection *)",
+      "PowerShell(Stop-Process *)",
+      "PowerShell($cards = \\(Invoke-RestMethod -Uri 'http://localhost:5000/api/cards' -Method Get\\).cards; $cards | Select-Object _id, fullName, emails, emailStatus | Format-Table -AutoSize)",
+      "PowerShell(try { Invoke-RestMethod -Uri 'http://localhost:5000/api/cards/6a16c5196c110a7d8bd6b709/send' -Method Post -ContentType 'application/json' } catch { $_.ErrorDetails.Message })",
+      "Bash(node scripts/temp-e2e.mjs)",
+      "Bash(node -e \"import\\('./services/extractCard.js'\\).then\\(m => console.log\\('module ok'\\)\\).catch\\(e => { console.error\\(e\\); process.exit\\(1\\); }\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(npx --yes vite build)",
+      "Bash(node --check controllers/cardController.js)",
+      "Bash(node --check services/extractCard.js)",
+      "Bash(dir backend *)",
+      "Bash(node --check services/mailer.js)",
+      "Bash(curl *)"
+    ]
+  }
+}

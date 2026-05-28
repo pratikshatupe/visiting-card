@@ -1,0 +1,21 @@
+{
+  "name": "visiting-card-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express + MongoDB backend for the Visiting Card Scanner (Tesseract.js OCR, no paid AI)",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jimp": "^0.22.12",
+    "mongoose": "^8.8.0",
+    "multer": "^2.0.1",
+    "nodemailer": "^8.0.9",
+    "tesseract.js": "^5.1.1"
+  }
+}
